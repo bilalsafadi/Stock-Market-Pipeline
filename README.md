@@ -1,15 +1,15 @@
 #  Stock Market Financial Data Pipeline
 
-This is my automated data pipeline that ingests live stock market data into a cloud database and visualizes it through an interactive dashboard.
+This is my data pipeline that ingests daily stock market data into a cloud database and visualizes it through an interactive dashboard.
 
 ## Tech Stack
-- **Python** — automated data ingestion using yfinance API
+- **Python** — data ingestion using yfinance API
 - **Azure SQL** — cloud-hosted database
 - **Power BI** — interactive dashboard with independent axis scaling per ticker
 - **SSMS** — database management and query execution
 
 ## Features
-- Pulls live stock data for tickers MSFT, LCID, WFC, and BAC
+- Pulls daily stock data for tickers MSFT, LCID, WFC, and BAC
 - Safe to run daily without duplicating data
 - Resolved reserved SQL keyword conflicts during data ingestion
 - Interactive Power BI dashboard with independent y-axis scaling per ticker
