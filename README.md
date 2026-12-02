@@ -27,3 +27,7 @@ This is my data pipeline that ingests daily stock market data into a cloud datab
 | LCID | Lucid Motors |
 | WFC | Wells Fargo |
 | BAC | Bank of America |
+
+## What Is Next?
+- Incremental loads: only pull dates newer than what's already in the database instead of re-pulling from 2020
+- Scheduling so the script runs on its own instead of manually
